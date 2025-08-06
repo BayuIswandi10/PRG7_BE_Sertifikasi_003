@@ -1,0 +1,103 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.20.5.final using JasperReports Library version 6.20.5-3efcf2e67f959db3888d79f73dde2dbd7acb4f8e  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="prodi" pageWidth="595" pageHeight="842" columnWidth="535" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="0d96d03c-7ab3-411b-9ec6-df0b363a571a">
+	<property name="com.jaspersoft.studio.data.sql.tables" value=""/>
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="Sample DB"/>
+	<queryString language="SQL">
+		<![CDATA[]]>
+	</queryString>
+	<field name="pro_id" class="java.lang.Integer"/>
+	<field name="pro_nama" class="java.lang.String"/>
+	<background>
+		<band/>
+	</background>
+	<title>
+		<band height="72">
+			<frame>
+				<reportElement mode="Opaque" x="-20" y="-20" width="595" height="92" backcolor="#006699" uuid="bdd6b975-0c48-4952-877f-a55030d3e032"/>
+				<staticText>
+					<reportElement x="20" y="20" width="234" height="43" forecolor="#FFFFFF" uuid="ab980bab-1796-4fbf-9f6c-16b6cf445020"/>
+					<textElement>
+						<font size="34" isBold="true"/>
+					</textElement>
+					<text><![CDATA[Sertifikasi]]></text>
+				</staticText>
+				<staticText>
+					<reportElement x="395" y="43" width="180" height="20" forecolor="#FFFFFF" uuid="1c1e9815-71af-4d19-92d9-ade2ef545dfc"/>
+					<textElement textAlignment="Right">
+						<font size="14" isBold="false"/>
+					</textElement>
+					<text><![CDATA[Prodi Reports]]></text>
+				</staticText>
+			</frame>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="13"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="21">
+			<line>
+				<reportElement x="-20" y="20" width="595" height="1" forecolor="#666666" uuid="30bf2048-f0bc-4366-b847-4d7d86790e89"/>
+			</line>
+			<staticText>
+				<reportElement x="0" y="0" width="278" height="21" uuid="2d941487-c539-4fa4-95eb-1c6c197cca0e">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="5e4f8c28-2c71-4379-b8ac-cadc66e0d650"/>
+				</reportElement>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[ID PRODI]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="278" y="0" width="277" height="21" uuid="21f16361-9b31-4640-87f1-f24dbe29decf">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="556ec8a5-e3ea-427a-9c98-b47ba323e56a"/>
+				</reportElement>
+				<textElement textAlignment="Center"/>
+				<text><![CDATA[NAMA PRODI]]></text>
+			</staticText>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="42">
+			<line>
+				<reportElement positionType="FixRelativeToBottom" x="0" y="19" width="555" height="1" uuid="92afd34e-da04-4d26-b17f-92bfd35697e5"/>
+			</line>
+			<textField>
+				<reportElement x="0" y="1" width="278" height="30" uuid="7d6d91a6-ed9f-4082-9e42-c7f52a5d6b4f">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="5e4f8c28-2c71-4379-b8ac-cadc66e0d650"/>
+				</reportElement>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{pro_id}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="278" y="0" width="277" height="30" uuid="b43c2838-3695-4d5a-97c7-9c3b510b82c7">
+					<property name="com.jaspersoft.studio.spreadsheet.connectionID" value="556ec8a5-e3ea-427a-9c98-b47ba323e56a"/>
+				</reportElement>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$F{pro_nama}]]></textFieldExpression>
+			</textField>
+		</band>
+	</detail>
+	<columnFooter>
+		<band/>
+	</columnFooter>
+	<pageFooter>
+		<band height="17">
+			<textField>
+				<reportElement mode="Opaque" x="0" y="4" width="515" height="13" backcolor="#E6E6E6" uuid="b2b1b000-9c1b-45a0-91e2-bc9b601b67f2"/>
+				<textElement textAlignment="Right"/>
+				<textFieldExpression><![CDATA["Page "+$V{PAGE_NUMBER}+" of"]]></textFieldExpression>
+			</textField>
+			<textField evaluationTime="Report">
+				<reportElement mode="Opaque" x="515" y="4" width="40" height="13" backcolor="#E6E6E6" uuid="95404d07-dad2-4dc7-915c-97f029128c27"/>
+				<textFieldExpression><![CDATA[" " + $V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+			<textField pattern="EEEEE dd MMMMM yyyy">
+				<reportElement x="0" y="4" width="100" height="13" uuid="eb2a7b86-ac34-43ac-bcf0-8c9b3597d6fb"/>
+				<textFieldExpression><![CDATA[new java.util.Date()]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band/>
+	</summary>
+</jasperReport>
